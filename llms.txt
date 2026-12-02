@@ -94,11 +94,12 @@ Fast.B supports Korean AI hardware startups and makers building: AI Glasses (AI 
 ### Itinerary (final; order and timing may change slightly depending on local conditions)
 - **Day 1 (Dec 15) — Exploring the AI Hardware Ecosystem**: Seoul → Shenzhen · Assembly factory visit · Special session: Donny Zhang — Understanding Shenzhen's manufacturing ecosystem · Orientation & team building (Jinsoo Jeon, CSO) · Opening keynote: China's manufacturing innovation and a map of Shenzhen's Physical AI ecosystem (Hugh Choi, CEO) · Go Global Center visit · Special session: Vicky Xie — China's government-led innovation & go-global platforms · Welcome dinner at MixC · Inno100 tour with Mike Lee
 - **Day 2 (Dec 16) — Manufacturing Ecosystem & Humanoids**: Molding factory visit · Huaqiangbei tour · DIGIT Robotics · PaXini · DexForce · Networking dinner with local experts, SUSTech and Fast.B mentors
-- **Day 3 (Dec 17) — Inside Shenzhen's Innovative Companies**: Seeed Factory (high-mix, low-volume production) · Seeed Studio (open hardware ecosystem; behind MicroDuck) · AI²Robotics · XtalPi (AI robotic autonomous labs) · Networking dinner and in-depth discussion among delegates
+- **Day 3 (Dec 17) — Inside Shenzhen's Innovative Companies**: Seeed Factory (high-mix, low-volume production) · Seeed Studio (open hardware ecosystem; behind MicroDuck) · AI²Robotics · XtalPi (AI innovation company; robotic autonomous labs) · Networking dinner and in-depth discussion among delegates
 - **Day 4 (Dec 18) — China's Industrial Design Innovation**: Check-out · Innozen Design visit · Special session: Michael Zheng — Behind Shenzhen's industrial design innovation · Insight sharing & discussion · Wrap-up (Hugh Choi & Jinsoo Jeon) — business applications and action items · Free exploration (Pony.ai robotaxi, drone delivery / robot mall, DJI Flagship Store, Xiaomi / Huawei stores, NIO / Li Auto / Xpeng stores, VR Park) · Shenzhen → Seoul
 
 ### Sites
-- Robotics & Physical AI: DIGIT Robotics, PaXini, DexForce, AI²Robotics, XtalPi
+- Robotics & Physical AI: DIGIT Robotics, PaXini, DexForce, AI²Robotics
+- AI innovation: XtalPi
 - Fast.B core partners: Innozen Design, Seeed Studio, Go Global Center
 - Supply chain: assembly factory, molding factory, Seeed Factory
 - Landmarks: Huaqiangbei, Inno100, Pony.ai Robotaxi, robot mall, DJI Flagship Store, Xiaomi / Huawei stores, NIO / Li Auto / Xpeng stores, VR Park
