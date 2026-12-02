@@ -91,17 +91,17 @@ Fast.B supports Korean AI hardware startups and makers building: AI Glasses (AI 
 - Small group (≤15) built for Q&A, private meetings, expert coaching, insight talks and a wrap-up session
 - Continuity after the trip through the Fast.B platform (Track V · Track C)
 
-### Itinerary (host companies being confirmed; subject to change)
-- **Day 1 (Dec 15)**: Korea → Shenzhen · Orientation & opening keynote (Go Global Center) · Special session: Vicky Xie — Understanding China's government-led innovation · 6S Robot Mall or InnoCampus · Huaqiangbei · Networking dinner
-- **Day 2 (Dec 16)**: AstriBot · Seeed | XFactory (Fast.B SCM partner) · AI²Robotics · DIGIT Robotics · EV / autonomous driving / robotics ecosystem tour · Dinner & insight talk with SUSTech and Fast.B mentors
-- **Day 3 (Dec 17)**: DexForce or LimX Dynamics · PaXini · Fast.B SCM factory visit (PCB, molding, assembly) · Special session: Donny Zhang — Understanding Shenzhen's manufacturing ecosystem · AIoT / XR / AI glasses ecosystem tour · Dinner & insight talk
-- **Day 4 (Dec 18)**: Special session: Michael Zheng — Behind Shenzhen's industrial design innovation · Insight sharing & wrap-up at Innozen Design · Free time / Shenzhen → Korea
+### Itinerary (final; order and timing may change slightly depending on local conditions)
+- **Day 1 (Dec 15) — Exploring the AI Hardware Ecosystem**: Seoul → Shenzhen · Assembly factory visit · Special session: Donny Zhang — Understanding Shenzhen's manufacturing ecosystem · Orientation & team building (Jinsoo Jeon, CSO) · Opening keynote: China's manufacturing innovation and a map of Shenzhen's Physical AI ecosystem (Hugh Choi, CEO) · Go Global Center visit · Special session: Vicky Xie — China's government-led innovation & go-global platforms · Welcome dinner at MixC · Inno100 tour with Mike Lee
+- **Day 2 (Dec 16) — Manufacturing Ecosystem & Humanoids**: Molding factory visit · Huaqiangbei tour · DIGIT Robotics · PaXini · DexForce · Networking dinner with local experts, SUSTech and Fast.B mentors
+- **Day 3 (Dec 17) — Inside Shenzhen's Innovative Companies**: Seeed Factory (high-mix, low-volume production) · Seeed Studio (open hardware ecosystem; behind MicroDuck) · AI²Robotics · XtalPi (AI robotic autonomous labs) · Networking dinner and in-depth discussion among delegates
+- **Day 4 (Dec 18) — China's Industrial Design Innovation**: Check-out · Innozen Design visit · Special session: Michael Zheng — Behind Shenzhen's industrial design innovation · Insight sharing & discussion · Wrap-up (Hugh Choi & Jinsoo Jeon) — business applications and action items · Free exploration (Pony.ai robotaxi, drone delivery / robot mall, DJI Flagship Store, Xiaomi / Huawei stores, NIO / Li Auto / Xpeng stores, VR Park) · Shenzhen → Seoul
 
-### Candidate sites
-- Robotics: LimX Dynamics, AI²Robotics, DexForce, PaXini, DIGIT Robotics, AstriBot
-- Fast.B core partners: Innozen Design, Seeed / XFactory, Go Global Center
-- Supply chain: component/PCB/molding/assembly factories, industrial design firms, 3NOD (prototyping), Huaqiang Electronics Association members
-- Landmarks: Huaqiangbei, 6S Robot Mall, Nanshan Robot Valley, Inno100, DJI Flagship, Pony.ai Robotaxi
+### Sites
+- Robotics & Physical AI: DIGIT Robotics, PaXini, DexForce, AI²Robotics, XtalPi
+- Fast.B core partners: Innozen Design, Seeed Studio, Go Global Center
+- Supply chain: assembly factory, molding factory, Seeed Factory
+- Landmarks: Huaqiangbei, Inno100, Pony.ai Robotaxi, robot mall, DJI Flagship Store, Xiaomi / Huawei stores, NIO / Li Auto / Xpeng stores, VR Park
 
 ### Fees (per person, VAT excluded; travel insurance not included)
 - Standard: KRW 4,000,000 — program, lunches & dinners, group transport (flights & hotel arranged individually)
