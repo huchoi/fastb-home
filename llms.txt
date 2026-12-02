@@ -106,8 +106,9 @@ Fast.B supports Korean AI hardware startups and makers building: AI Glasses (AI 
 
 ### Fees (per person, VAT excluded; travel insurance not included)
 - Standard: KRW 4,000,000 — program, lunches & dinners, group transport (flights & hotel arranged individually)
-- Option 1: KRW 5,500,000 — incl. flights + hotel (twin sharing)
-- Option 2: KRW 5,900,000 — incl. flights + hotel (single room)
+- Option 1: KRW 5,500,000 — incl. flights + hotel (twin sharing) at Crowne Plaza Shenzhen Futian (5-star)
+- Option 2: KRW 5,900,000 — incl. flights + hotel (single room) at Crowne Plaza Shenzhen Futian (5-star)
+- Airfares may increase depending on when you apply
 
 ### Who should join
 - Companies looking to prototype or manufacture AI hardware
